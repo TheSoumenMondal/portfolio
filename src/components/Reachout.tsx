@@ -1,5 +1,5 @@
 "use client";
-import { IconBrandGithub, IconBrandLinkedin, IconBrandMedium, IconBrandTwitter, IconMail, IconPaperclip } from "@tabler/icons-react";
+import { IconBrandGithub, IconBrandLinkedin, IconBrandTwitter, IconMail, IconPaperclip } from "@tabler/icons-react";
 
 interface ReachoutProps {
   title?: string;
@@ -9,7 +9,6 @@ interface ReachoutProps {
     resume?: string;
     github?: string;
     linkedin?: string;
-    medium?: string;
     mail?: string;
   };
 }
@@ -21,7 +20,6 @@ export default function Reachout({
     twitter: "https://x.com/soumendotcom",
     github: "https://github.com/TheSoumenMondal",
     linkedin: "https://www.linkedin.com/in/thesoumenmondal50/",
-    medium: "https://medium.com/@thesoumen",
     resume: "https://drive.google.com/file/d/1b9l47Lfu8GucoagbWVLpO3dWyvntWPiz/view?usp=drive_link",
     mail: "mailto:thesoumenmondal50@gmail.com",
   },
@@ -104,29 +102,6 @@ export default function Reachout({
               />
               <span className="hidden sm:inline text-sm font-medium dark:text-white/80 text-black/80 group-hover:text-[#006FEE] transition-colors duration-200">
                 LinkedIn
-              </span>
-            </a>
-          )}
-
-          {socialLinks.medium && (
-            <a
-              className="flex items-center justify-center sm:justify-start space-x-0 sm:space-x-3 hover:opacity-80 transition-all duration-200 group p-3 sm:px-3 sm:py-3 lg:p-0 rounded-full sm:rounded-lg bg-gray-100/80 dark:bg-[hsl(0,3%,6.5%)] sm:bg-gray-50/50 sm:dark:bg-gray-800/30 lg:bg-transparent lg:dark:bg-transparent border border-gray-200/60 dark:border-gray-700/60 sm:border-gray-200/50 sm:dark:border-gray-700/50 lg:border-none hover:bg-gray-200/80 dark:hover:bg-gray-700/70 sm:hover:bg-gray-100/50 sm:dark:hover:bg-gray-700/40 lg:hover:bg-transparent lg:dark:hover:bg-transparent"
-              href={socialLinks.medium}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                WebkitTapHighlightColor: "transparent",
-                WebkitTouchCallout: "none",
-                WebkitUserSelect: "none",
-                userSelect: "none",
-              }}
-            >
-              <IconBrandMedium
-                size={20}
-                className="sm:size-[18px] group-hover:scale-110 transition-transform duration-200 shrink-0 text-gray-700 dark:text-gray-200 sm:text-gray-600 sm:dark:text-gray-300"
-              />
-              <span className="hidden sm:inline text-sm font-medium dark:text-white/80 text-black/80 group-hover:text-[#006FEE] transition-colors duration-200">
-                Medium
               </span>
             </a>
           )}
