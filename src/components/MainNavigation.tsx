@@ -35,7 +35,6 @@ export default function ResizablePortfolioNavigation() {
 
   return (
     <Navbar>
-      {/* Desktop Navigation */}
       <NavBody>
         <NavbarLogo />
         <div className="flex items-center gap-3">
@@ -43,7 +42,6 @@ export default function ResizablePortfolioNavigation() {
         </div>
       </NavBody>
 
-      {/* Mobile Navigation */}
       <MobileNav>
         <MobileNavHeader>
           <NavbarLogo />

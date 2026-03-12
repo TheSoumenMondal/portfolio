@@ -1,6 +1,10 @@
 "use client";
-import { IconBrandGithub, IconBrandLinkedin, IconBrandTwitter, IconPaperclip } from "@tabler/icons-react";
-
+import {
+  IconBrandGithub,
+  IconBrandLinkedin,
+  IconBrandTwitter,
+  IconPaperclip,
+} from "@tabler/icons-react";
 
 interface ProfileHeaderProps {
   name?: string;
@@ -17,14 +21,15 @@ interface ProfileHeaderProps {
 
 export default function ProfileHeader({
   name = "Soumen Mondal",
-  age = "22",
+  age,
   title = "full-stack developer • engineer",
   profileImage = "/pfp.jpg",
   socialLinks = {
     twitter: "https://x.com/soumen_mondal",
     github: "https://github.com/TheSoumenMondal",
     linkedin: "https://www.linkedin.com/in/thesoumenmondal50/",
-    resume: "https://drive.google.com/file/d/1JLkDAcnBYZklqu8lRUJ0a4aE9F1TeHvn/view?usp=drive_link",
+    resume:
+      "https://drive.google.com/file/d/1b9l47Lfu8GucoagbWVLpO3dWyvntWPiz/view?usp=drive_link",
   },
 }: ProfileHeaderProps) {
   return (
@@ -43,7 +48,7 @@ export default function ProfileHeader({
           <h1 className="font-(family-name:--font-instrument-serif) text-2xl sm:text-4xl tracking-[0.01em] font-medium mb-0">
             {name}
           </h1>
-          <p className="opacity-40 text-xs sm:text-sm">
+          <p className="opacity-40 text-xs sm:text-sm font-(family-name:--font-ubuntu) font-semibold mt-1">
             {age} • {title}
           </p>
         </div>

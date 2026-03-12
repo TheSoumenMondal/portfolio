@@ -42,7 +42,6 @@ const ProjectCard = ({
 
   return (
     <div className="w-full flex flex-col lg:flex-row gap-6 lg:gap-8 items-center lg:items-start">
-      {/* Left side: Content (Title, Description, Tags, Buttons) */}
       <div className="w-full lg:w-1/2 flex flex-col order-2 lg:order-1">
         <div className="mb-4">
           <h3 className="text-2xl lg:text-3xl font-semibold mb-3 font-(family-name:--font-merriweather)">
@@ -86,7 +85,6 @@ const ProjectCard = ({
         </div>
       </div>
 
-      {/* Right side: Image */}
       <div className="w-full lg:w-1/2 order-1 lg:order-2">
         <div className="w-full rounded-lg overflow-hidden border dark:border-white/10 border-black/10">
           {projectDemoImage && (

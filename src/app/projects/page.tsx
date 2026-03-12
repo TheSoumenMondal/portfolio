@@ -1,6 +1,7 @@
 "use client";
 import DiagonalPattern from "@/components/DiagonalPattern";
 import ProjectCard from "@/components/ProjectCard";
+import CallToAction from "@/components/CallToAction";
 import { projects } from "@/constants/projects";
 
 const ProjectsPage = () => {
@@ -13,11 +14,9 @@ const ProjectsPage = () => {
         <DiagonalPattern side="left" />
         <DiagonalPattern side="right" />
 
-        {/* Main Content */}
         <div className="mx-auto sm:w-[calc(100%-120px)] w-full max-w-4xl px-4 sm:px-0 min-h-screen">
-          {/* Page Header */}
           <div className="mb-8 sm:mb-12 px-8 pt-8">
-            <h1 className="font-(family-name:--font-instrument-serif) text-3xl sm:text-4xl md:text-5xl font-semibold mb-3 dark:text-white text-black">
+            <h1 className="font-(family-name:--font-instrument-serif) text-3xl sm:text-4xl md:text-4xl font-semibold mb-3 dark:text-white text-black">
               Projects
             </h1>
             <p className="text-base font-(family-name:--font-ubuntu) dark:text-white/70 text-black/70">
@@ -25,9 +24,7 @@ const ProjectsPage = () => {
             </p>
           </div>
 
-          {/* Projects Grid - You can add your projects here */}
           <div className="space-y-8 sm:space-y-12 pb-12">
-            {/* Example Project Card - Replace with your actual projects */}
             {projects.map((project, index) => (
               <div
                 key={index}
@@ -37,7 +34,13 @@ const ProjectsPage = () => {
               </div>
             ))}
 
-            {/* Add more project cards here */}
+            <div className="px-6 sm:px-8">
+              <CallToAction
+                preText="Want to explore all my repositories?"
+                linkText="Visit My GitHub"
+                linkUrl="https://github.com/TheSoumenMondal"
+              />
+            </div>
           </div>
         </div>
       </div>

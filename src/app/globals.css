@@ -211,7 +211,6 @@
   }
 }
 
-/* Text overflow utilities */
 .line-clamp-1 {
   overflow: hidden;
   display: -webkit-box;
@@ -233,14 +232,12 @@
   -webkit-line-clamp: 3;
 }
 
-/* Word breaking utilities */
 .break-words {
   word-wrap: break-word;
   overflow-wrap: break-word;
   hyphens: auto;
 }
 
-/* Container constraints */
 .container-constraint {
   max-width: 100%;
   overflow: hidden;

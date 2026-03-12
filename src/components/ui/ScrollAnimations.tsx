@@ -76,7 +76,6 @@ export const ScrollToTop = () => {
   );
 };
 
-// Hook for smooth scroll animations
 export const useScrollAnimation = () => {
   const { scrollY } = useScroll();
 

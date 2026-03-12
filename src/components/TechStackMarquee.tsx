@@ -3,9 +3,7 @@
 import { Marquee } from "@/components/magicui/marquee";
 import Image from "next/image";
 
-// Tech Stack Data
 const techStack = [
-  // Languages
   {
     name: "JavaScript",
     category: "language",
@@ -37,7 +35,6 @@ const techStack = [
     color: "bg-indigo-500",
   },
 
-  // Frameworks & Libraries
   {
     name: "React.js",
     category: "framework",
@@ -69,7 +66,6 @@ const techStack = [
     color: "bg-teal-500",
   },
 
-  // Databases & Tools
   {
     name: "MongoDB",
     category: "database",
@@ -89,7 +85,6 @@ const techStack = [
     color: "bg-red-600",
   },
 
-  // Developer Tools
   {
     name: "Git",
     category: "tool",
@@ -114,9 +109,7 @@ function TechIcon({ tech, className = "" }: TechIconProps) {
     <div
       className={`flex flex-col items-center justify-center p-2 sm:p-3 transition-all duration-300 hover:scale-105 min-w-20 sm:min-w-[90px] group ${className}`}
     >
-      {/* Icon Container */}
       <div className="relative w-8 h-8 sm:w-10 sm:h-10 mb-1.5 sm:mb-2 flex items-center justify-center">
-        {/* Try to load actual SVG, fallback to colorful placeholder */}
         <div className="w-full h-full relative">
           <Image
             src={tech.icon}
@@ -125,7 +118,6 @@ function TechIcon({ tech, className = "" }: TechIconProps) {
             height={40}
             className="w-full h-full object-contain transition-all hover:opacity-80 grayscale hover:grayscale-0"
             onError={(e) => {
-              // If image fails to load, replace with colorful placeholder
               const target = e.target as HTMLImageElement;
               target.style.display = "none";
               const parent = target.parentElement;
@@ -143,7 +135,6 @@ function TechIcon({ tech, className = "" }: TechIconProps) {
         </div>
       </div>
 
-      {/* Tech Name */}
       <span className="text-[10px] sm:text-xs text-center font-medium text-gray-700 dark:text-gray-300 leading-tight group-hover:text-gray-900 dark:group-hover:text-white transition-colors">
         {tech.name}
       </span>
