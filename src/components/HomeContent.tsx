@@ -45,7 +45,7 @@ export default function NewHeroSection() {
               socialLinks={{
                 twitter: "https://x.com/soumendotcom",
                 github: "https://github.com/TheSoumenMondal",
-                linkedin: "https://www.linkedin.com/in/soumen-mondal/",
+                linkedin: "https://www.linkedin.com/in/thesoumenmondal50/",
                 resume:
                   "https://drive.google.com/file/d/1b9l47Lfu8GucoagbWVLpO3dWyvntWPiz/view?usp=drive_link",
               }}
